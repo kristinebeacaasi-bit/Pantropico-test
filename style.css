@@ -1,0 +1,29 @@
+body::before{
+    content:"🍍 🥭 🍉 🍌";
+    position:fixed;
+    font-size:40px;
+    opacity:.08;
+    width:100%;
+    animation:float 20s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-120vh);
+    }
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.logo svg {
+    width: 70px;
+    height: 70px;
